@@ -1,5 +1,33 @@
 [
  {
+  "id": "nin-splatoon-3-versao-12-0-1-anarchy-battle",
+  "platform": "nin",
+  "category": "Notícias",
+  "gen": "switch2",
+  "title": "Splatoon 3 recebe a versão 12.0.1 com correção no matchmaking do Anarchy Battle (Series)",
+  "excerpt": "A atualização de 26 de novembro resolve partidas ranqueadas que às vezes não fechavam e mantém compatibilidade com os replays da 12.0.0.",
+  "body": "<p>A Nintendo lançou em <strong>26 de novembro</strong> a <strong>versão 12.0.1</strong> de <strong>Splatoon 3</strong>. É uma atualização pequena, que chega nove dias depois da versão 12.0.0 e corrige um problema nas partidas ranqueadas.</p>\n<h3>O que foi corrigido</h3>\n<ul><li>Em <strong>Anarchy Battle (Series)</strong>, às vezes o matchmaking não terminava de montar a partida. O problema foi resolvido.</li></ul>\n<h3>Replays</h3>\n<ul><li>A versão é compatível com os replays de batalha gravados na <strong>12.0.0</strong>.</li><li>Replays da <strong>11.3.0</strong> ou anteriores não funcionam.</li></ul>\n<h3>Contexto</h3>\n<p>A versão 12.0.0 saiu em <strong>17 de novembro</strong>. As notas da 12.0.1 foram publicadas na página oficial de suporte da Nintendo, que hoje lista esta como a atualização mais recente do jogo.</p>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/nin-splatoon-3-versao-12-0-1-anarchy-battle.png",
+  "read_time": "2 min",
+  "published_at": "2026-11-28T23:20:17.730792+00:00",
+  "featured": false,
+  "created_at": "2026-11-28T23:20:17.730792+00:00",
+  "title_en": "Splatoon 3 gets version 12.0.1 with a matchmaking fix for Anarchy Battle (Series)",
+  "excerpt_en": "The November 26 update fixes ranked matches that sometimes failed to form and stays compatible with 12.0.0 replays.",
+  "body_en": "<p>Nintendo released <strong>version 12.0.1</strong> of <strong>Splatoon 3</strong> on <strong>November 26</strong>. It is a small update that arrives nine days after version 12.0.0 and fixes an issue in ranked matches.</p>\n<h3>What was fixed</h3>\n<ul><li>In <strong>Anarchy Battle (Series)</strong>, matchmaking would sometimes fail to complete. This has been fixed.</li></ul>\n<h3>Replays</h3>\n<ul><li>The version is compatible with battle replays recorded on <strong>12.0.0</strong>.</li><li>Replays from <strong>11.3.0</strong> or earlier are not compatible.</li></ul>\n<h3>Context</h3>\n<p>Version 12.0.0 came out on <strong>November 17</strong>. The 12.0.1 notes were published on Nintendo's official support page, which now lists it as the game's latest update.</p>",
+  "fontes": [
+   {
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/59461/~/how-to-update-splatoon-3",
+    "nome": "Nintendo Support"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
+    "nome": "Nintendo Life"
+   }
+  ]
+ },
+ {
   "id": "nin-hollow-knight-silksong-sea-of-sorrow-11-dezembro-gratis",
   "platform": "nin",
   "category": "Notícias",

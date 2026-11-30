@@ -1,5 +1,33 @@
 [
  {
+  "id": "xbox-gta6-atualizacao-930-087-001-correcoes-framerate-xbox",
+  "platform": "xbox",
+  "category": "Notícias",
+  "gen": "series-x",
+  "title": "GTA 6 recebe a atualização 930.087.001 com dezenas de correções, incluindo a taxa de quadros no Xbox Series X|S",
+  "excerpt": "O patch de 30 de novembro para PS5 e Xbox Series X|S corrige missões travadas, crashes, o nível de procurado e o framerate errado no Xbox depois de retomar o jogo.",
+  "body": "<p>A Rockstar publicou a atualização <strong>930.087.001</strong> de <strong>GTA VI</strong> para <strong>PS5</strong> e <strong>Xbox Series X|S</strong> em <strong>30 de novembro</strong>. As notas oficiais trazem dez seções e são todas de correções. Entre elas está o conserto da taxa de quadros errada no Xbox depois de retomar o jogo.</p>\n<h3>Principais correções</h3>\n<ul><li>Diversos problemas em todos os capítulos que <strong>bloqueavam o progresso</strong>, além de missões opcionais travadas e missões da história que não ficavam disponíveis.</li><li>Reiniciar o jogo agora resolve o caso da missão <strong>'Fully Catered'</strong> aparecer duas vezes e não poder ser concluída.</li><li>No Capítulo 3, não era possível trocar de personagem depois de <strong>'Missing Tourists'</strong>. No Capítulo 2, o horário do dia parava de avançar.</li><li>O marcador de <strong>'It's a Date'</strong> sumia do mapa, e Jason às vezes perdia a bolsa com as roupas de Lucia.</li><li>Uma quantidade significativa de <strong>travamentos</strong>, telas pretas, áudio faltando ou fora de sincronia e o aviso de \"não foi possível salvar automaticamente\" aparecendo sem motivo.</li></ul>\n<h3>Xbox e desempenho</h3>\n<ul><li>Taxa de quadros incorreta no <strong>Xbox Series X e S</strong> depois de retomar o jogo.</li><li>O jogador ficava preso na visão em primeira pessoa depois de usar o celular do jogo.</li></ul>\n<h3>Mundo, polícia e veículos</h3>\n<ul><li><strong>GPS:</strong> aviso de curva cedo demais, destinos errados e linha de direção ausente no minimapa.</li><li><strong>Nível de procurado:</strong> jogadores marcados sem motivo, níveis que subiam ou caíam errado e procurado aplicado sem testemunhas.</li><li><strong>Veículos:</strong> carros surgindo do nada ou atravessando uns aos outros, peso errado e veículos caindo pelo chão.</li><li>Conteúdo da <strong>Ultimate Edition</strong> que não aparecia nas lojas do jogo, e juros bloqueados nas contas do BuckMe.</li></ul>\n<p>A Rockstar não informou o tamanho do download.</p>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/xbox-gta6-atualizacao-930-087-001-correcoes-framerate-xbox.jpg",
+  "read_time": "3 min",
+  "published_at": "2026-11-30T17:21:01.764624+00:00",
+  "featured": false,
+  "created_at": "2026-11-30T17:21:01.764624+00:00",
+  "title_en": "GTA 6 gets update 930.087.001 with dozens of fixes, including the framerate on Xbox Series X|S",
+  "excerpt_en": "The November 30 patch for PS5 and Xbox Series X|S fixes stuck missions, crashes, the wanted level and the wrong framerate on Xbox after resuming the game.",
+  "body_en": "<p>Rockstar released update <strong>930.087.001</strong> for <strong>GTA VI</strong> on <strong>PS5</strong> and <strong>Xbox Series X|S</strong> on <strong>November 30</strong>. The official notes span ten sections, all of them fixes. They include a fix for the incorrect framerate on Xbox after resuming the game.</p>\n<h3>Headline fixes</h3>\n<ul><li>Numerous issues across all chapters that <strong>blocked progress</strong>, plus stuck optional missions and story missions that were not available.</li><li>Rebooting the game now resolves the <strong>'Fully Catered'</strong> mission appearing twice and preventing completion.</li><li>In Chapter 3, players could not switch characters after <strong>'Missing Tourists'</strong>. In Chapter 2, the time of day stopped progressing.</li><li>The <strong>'It's a Date'</strong> blip disappeared from the map, and Jason sometimes lost the bag with Lucia's clothes.</li><li>A significant number of <strong>crashes</strong>, black screens, missing or out-of-sync audio, and the \"unable to autosave\" warning showing incorrectly.</li></ul>\n<h3>Xbox and performance</h3>\n<ul><li>Incorrect framerate on <strong>Xbox Series X and S</strong> after resuming the game.</li><li>Players getting stuck in first-person view after using the in-game phone.</li></ul>\n<h3>World, police and vehicles</h3>\n<ul><li><strong>GPS:</strong> turn prompts announced too early, wrong destinations and a missing direction line on the mini map.</li><li><strong>Wanted level:</strong> players flagged incorrectly, levels rising or falling wrongly, and wanted status applied with no witnesses.</li><li><strong>Vehicles:</strong> cars appearing suddenly or clipping into each other, incorrect weight and vehicles falling through the ground.</li><li><strong>Ultimate Edition</strong> content missing from in-game stores, and interest payments blocked on BuckMe accounts.</li></ul>\n<p>Rockstar did not state the download size.</p>",
+  "fontes": [
+   {
+    "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    "nome": "Rockstar Games Support"
+   },
+   {
+    "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
+    "nome": "Pure Xbox"
+   }
+  ]
+ },
+ {
   "id": "nin-splatoon-3-versao-12-0-1-anarchy-battle",
   "platform": "nin",
   "category": "Notícias",
@@ -576,34 +604,6 @@
   ]
  },
  {
-  "id": "nin-zelda-ocarina-of-time-jogo-fisico-mais-vendido-2026-eua",
-  "platform": "nin",
-  "category": "Notícias",
-  "gen": "switch2",
-  "title": "Zelda: Ocarina of Time já é o jogo físico mais vendido de 2026 nos EUA, segundo a Circana",
-  "excerpt": "Em uma semana, o remake para Switch 2 passou de 1 milhão de unidades físicas nos EUA, algo que não acontecia desde Tears of the Kingdom.",
-  "body": "<p>Bastou uma semana: o remake de <strong>The Legend of Zelda: Ocarina of Time</strong> para Switch 2 já é o <strong>jogo físico mais vendido de 2026 nos Estados Unidos</strong>. O dado é da Circana e foi divulgado por Mat Piscatella, analista da empresa.</p>\n<h3>Os números da Circana</h3>\n<ul>\n<li>O ranking considera as vendas em mídia física no mercado americano.</li>\n<li>O remake liderou o ano depois de apenas <strong>uma semana à venda</strong>.</li>\n<li>É o primeiro jogo a passar de <strong>1 milhão de unidades físicas</strong> na semana de estreia nos EUA desde The Legend of Zelda: Tears of the Kingdom, de 2023.</li>\n</ul>",
-  "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/nin-zelda-ocarina-of-time-jogo-fisico-mais-vendido-2026-eua.png",
-  "read_time": "2 min",
-  "published_at": "2026-11-17T10:19:44.689248+00:00",
-  "featured": false,
-  "created_at": "2026-11-17T10:19:44.689248+00:00",
-  "title_en": "Zelda: Ocarina of Time is already 2026's best-selling physical game in the US, per Circana",
-  "excerpt_en": "In one week, the Switch 2 remake passed 1 million physical units in the US, something no game had done since Tears of the Kingdom.",
-  "body_en": "<p>One week was all it took: the Switch 2 remake of <strong>The Legend of Zelda: Ocarina of Time</strong> is already <strong>2026's best-selling physical video game in the US</strong>. The data comes from Circana and was shared by the firm's analyst Mat Piscatella.</p>\n<h3>Circana's numbers</h3>\n<ul>\n<li>The ranking covers physical sales in the US market.</li>\n<li>The remake topped the year after just <strong>one week on sale</strong>.</li>\n<li>It is the first game to pass <strong>1 million physical units</strong> in its US launch week since 2023's The Legend of Zelda: Tears of the Kingdom.</li>\n</ul>",
-  "fontes": [
-   {
-    "url": "https://bsky.app/profile/matpiscatella.bsky.social/post/3n2hmkf5tt227",
-    "nome": "Mat Piscatella (Circana), no Bluesky"
-   },
-   {
-    "url": "https://www.nintendolife.com/news/2026/11/zelda-ocarina-of-time-remake-crowned-2026s-best-selling-physical-video-game-in-the-us",
-    "nome": "Nintendo Life"
-   }
-  ]
- },
- {
   "id": "xbox-doom-dark-ages-revelations-slaughter-mode-gratis",
   "platform": "xbox",
   "category": "Notícias",
@@ -628,6 +628,34 @@
    {
     "url": "https://www.purexbox.com/news/2026/11/doom-the-dark-ages-revelations-gets-a-major-free-slaughter-mode-update-today",
     "nome": "Pure Xbox"
+   }
+  ]
+ },
+ {
+  "id": "nin-zelda-ocarina-of-time-jogo-fisico-mais-vendido-2026-eua",
+  "platform": "nin",
+  "category": "Notícias",
+  "gen": "switch2",
+  "title": "Zelda: Ocarina of Time já é o jogo físico mais vendido de 2026 nos EUA, segundo a Circana",
+  "excerpt": "Em uma semana, o remake para Switch 2 passou de 1 milhão de unidades físicas nos EUA, algo que não acontecia desde Tears of the Kingdom.",
+  "body": "<p>Bastou uma semana: o remake de <strong>The Legend of Zelda: Ocarina of Time</strong> para Switch 2 já é o <strong>jogo físico mais vendido de 2026 nos Estados Unidos</strong>. O dado é da Circana e foi divulgado por Mat Piscatella, analista da empresa.</p>\n<h3>Os números da Circana</h3>\n<ul>\n<li>O ranking considera as vendas em mídia física no mercado americano.</li>\n<li>O remake liderou o ano depois de apenas <strong>uma semana à venda</strong>.</li>\n<li>É o primeiro jogo a passar de <strong>1 milhão de unidades físicas</strong> na semana de estreia nos EUA desde The Legend of Zelda: Tears of the Kingdom, de 2023.</li>\n</ul>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/nin-zelda-ocarina-of-time-jogo-fisico-mais-vendido-2026-eua.png",
+  "read_time": "2 min",
+  "published_at": "2026-11-17T10:19:44.689248+00:00",
+  "featured": false,
+  "created_at": "2026-11-17T10:19:44.689248+00:00",
+  "title_en": "Zelda: Ocarina of Time is already 2026's best-selling physical game in the US, per Circana",
+  "excerpt_en": "In one week, the Switch 2 remake passed 1 million physical units in the US, something no game had done since Tears of the Kingdom.",
+  "body_en": "<p>One week was all it took: the Switch 2 remake of <strong>The Legend of Zelda: Ocarina of Time</strong> is already <strong>2026's best-selling physical video game in the US</strong>. The data comes from Circana and was shared by the firm's analyst Mat Piscatella.</p>\n<h3>Circana's numbers</h3>\n<ul>\n<li>The ranking covers physical sales in the US market.</li>\n<li>The remake topped the year after just <strong>one week on sale</strong>.</li>\n<li>It is the first game to pass <strong>1 million physical units</strong> in its US launch week since 2023's The Legend of Zelda: Tears of the Kingdom.</li>\n</ul>",
+  "fontes": [
+   {
+    "url": "https://bsky.app/profile/matpiscatella.bsky.social/post/3n2hmkf5tt227",
+    "nome": "Mat Piscatella (Circana), no Bluesky"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2026/11/zelda-ocarina-of-time-remake-crowned-2026s-best-selling-physical-video-game-in-the-us",
+    "nome": "Nintendo Life"
    }
   ]
  },

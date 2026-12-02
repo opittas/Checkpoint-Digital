@@ -1,5 +1,33 @@
 [
  {
+  "id": "nin-zelda-ocarina-of-time-versao-1-1-3-hall-of-fallen-foes",
+  "platform": "nin",
+  "category": "Notícias",
+  "gen": "switch2",
+  "title": "Zelda: Ocarina of Time recebe a versão 1.1.3 com correção no contra o relógio do Hall of Fallen Foes",
+  "excerpt": "O terceiro patch do remake para Switch 2 saiu em 1º de dezembro e corrige os tempos que não eram registrados corretamente.",
+  "body": "<p>A Nintendo lançou em <strong>1º de dezembro</strong> a <strong>versão 1.1.3</strong> de <strong>The Legend of Zelda: Ocarina of Time</strong> no <strong>Switch 2</strong>. É o terceiro patch do remake, e ele traz uma única correção, ligada ao <strong>Hall of Fallen Foes</strong>, um dos conteúdos novos desta versão.</p>\n<h3>O que foi corrigido</h3>\n<ul><li>Os resultados de <strong>contra o relógio</strong> no Hall of Fallen Foes não eram registrados corretamente. O problema foi resolvido.</li></ul>\n<h3>Zelda Notes</h3>\n<ul><li>Segundo a Nintendo, a atualização mais recente é necessária para usar os recursos do jogo ligados ao app <strong>Zelda Notes</strong>.</li></ul>\n<h3>Atualizações anteriores</h3>\n<ul><li><strong>Versão 1.1.2:</strong> lançada em 25 de novembro, com correções de bugs.</li><li><strong>Versão 1.1.1:</strong> lançada em 4 de novembro.</li></ul>\n<p>As notas foram publicadas na página oficial de suporte da Nintendo, que já lista a 1.1.3 como a atualização mais recente do jogo.</p>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/nin-zelda-ocarina-of-time-versao-1-1-3-hall-of-fallen-foes.png",
+  "read_time": "2 min",
+  "published_at": "2026-12-02T10:20:19.937606+00:00",
+  "featured": false,
+  "created_at": "2026-12-02T10:20:19.937606+00:00",
+  "title_en": "Zelda: Ocarina of Time gets version 1.1.3 with a fix for Hall of Fallen Foes time trials",
+  "excerpt_en": "The remake's third Switch 2 patch arrived on December 1 and fixes times that were not being recorded correctly.",
+  "body_en": "<p>Nintendo released <strong>version 1.1.3</strong> of <strong>The Legend of Zelda: Ocarina of Time</strong> on <strong>Switch 2</strong> on <strong>December 1</strong>. It is the remake's third patch, and it brings a single fix tied to the <strong>Hall of Fallen Foes</strong>, one of this version's new additions.</p>\n<h3>What was fixed</h3>\n<ul><li><strong>Time trial</strong> results in the Hall of Fallen Foes were not being recorded correctly. This has been fixed.</li></ul>\n<h3>Zelda Notes</h3>\n<ul><li>According to Nintendo, the latest update is required to use the game-linked features in the <strong>Zelda Notes</strong> app.</li></ul>\n<h3>Previous updates</h3>\n<ul><li><strong>Version 1.1.2:</strong> released November 25, with bug fixes.</li><li><strong>Version 1.1.1:</strong> released November 4.</li></ul>\n<p>The notes were published on Nintendo's official support page, which now lists 1.1.3 as the game's latest update.</p>",
+  "fontes": [
+   {
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71859",
+    "nome": "Nintendo Support"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2026/12/zelda-ocarina-of-time-ver-1-1-3-live-on-switch-2-here-are-the-patch-notes",
+    "nome": "Nintendo Life"
+   }
+  ]
+ },
+ {
   "id": "ps-gta6-phantom-blade-zero-indicados-players-voice-the-game-awards",
   "platform": "ps",
   "category": "Notícias",

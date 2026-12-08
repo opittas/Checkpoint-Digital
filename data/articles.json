@@ -1,5 +1,33 @@
 [
  {
+  "id": "ps-gta6-atualizacao-8-dezembro-1-003-001-missoes-corrigidas",
+  "platform": "ps",
+  "category": "Notícias",
+  "gen": "ps5",
+  "title": "GTA 6 recebe atualização em 8 de dezembro que corrige missões travadas e modelos invisíveis",
+  "excerpt": "As notas oficiais da Rockstar listam 13 correções no PS5 e no Xbox Series, incluindo Fully Catered, Power Play e The Cartel Heist.",
+  "body": "<p>A Rockstar lançou em <strong>8 de dezembro</strong> uma nova atualização de <strong>GTA VI</strong> no <strong>PS5</strong> e no <strong>Xbox Series X|S</strong>. As notas oficiais trazem 13 correções, com destaque para <strong>missões que não avançavam</strong>. No PS5, segundo a Push Square, o jogo vai para a <strong>versão 1.003.001</strong>, com cerca de <strong>600 MB</strong>.</p>\n<h3>Missões corrigidas</h3>\n<ul><li>A Rockstar corrigiu vários problemas que impediam o progresso em missões, entre elas <strong>Fully Catered</strong>, <strong>Power Play</strong> e <strong>The Cartel Heist</strong>.</li></ul>\n<h3>Correções gerais</h3>\n<ul><li>Melhorias no <strong>salvamento automático</strong>.</li><li>Ajustes no efeito gráfico de <strong>ondas de calor</strong>.</li><li>Modelos de personagem que apareciam <strong>fundidos ou invisíveis</strong>.</li><li>Jogador que podia ficar <strong>preso na Joey's Mod Shop</strong>.</li><li>Jogador que <strong>atravessava o mapa</strong> ao usar o celular do jogo.</li><li>Níveis de <strong>procurado</strong> que não eram aplicados corretamente.</li><li>Links dos blocos da página da loja, objetos que surgiam de repente na tela (<strong>LOD pops</strong>) e textos do jogo em alguns idiomas.</li></ul>\n<h3>Contexto</h3>\n<p>É a segunda atualização listada nessa página de suporte da Rockstar. A anterior, de 30 de novembro, trouxe uma lista bem maior de correções.</p>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/ps-gta6-atualizacao-8-dezembro-1-003-001-missoes-corrigidas.jpg",
+  "read_time": "2 min",
+  "published_at": "2026-12-08T17:20:03.531456+00:00",
+  "featured": false,
+  "created_at": "2026-12-08T17:20:03.531456+00:00",
+  "title_en": "GTA 6 gets a December 8 update fixing stuck missions and invisible player models",
+  "excerpt_en": "Rockstar's official notes list 13 fixes on PS5 and Xbox Series, including Fully Catered, Power Play and The Cartel Heist.",
+  "body_en": "<p>Rockstar released a new <strong>GTA VI</strong> update on <strong>PS5</strong> and <strong>Xbox Series X|S</strong> on <strong>December 8</strong>. The official notes list 13 fixes, led by <strong>missions that would not progress</strong>. On PS5, according to Push Square, the game moves to <strong>version 1.003.001</strong>, at around <strong>600 MB</strong>.</p>\n<h3>Mission fixes</h3>\n<ul><li>Rockstar fixed several issues that stopped missions from progressing, including <strong>Fully Catered</strong>, <strong>Power Play</strong> and <strong>The Cartel Heist</strong>.</li></ul>\n<h3>General fixes</h3>\n<ul><li><strong>Autosave</strong> improvements.</li><li>Adjustments to the <strong>heat haze</strong> graphics effect.</li><li>Player models appearing <strong>merged or invisible</strong>.</li><li>The player could get <strong>stuck in Joey's Mod Shop</strong>.</li><li>The player could <strong>clip through the map</strong> when using the in-game phone.</li><li><strong>Wanted levels</strong> not being applied correctly.</li><li>Store Page tile links, objects popping in on screen (<strong>LOD pops</strong>) and in-game text in some languages.</li></ul>\n<h3>Context</h3>\n<p>This is the second update listed on this Rockstar support page. The previous one, on November 30, brought a much longer list of fixes.</p>",
+  "fontes": [
+   {
+    "url": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
+    "nome": "Rockstar Games Support"
+   },
+   {
+    "url": "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here",
+    "nome": "Push Square"
+   }
+  ]
+ },
+ {
   "id": "ps-gta6-mais-baixado-playstation-store-novembro-2026",
   "platform": "ps",
   "category": "Notícias",

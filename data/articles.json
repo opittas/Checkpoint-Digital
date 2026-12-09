@@ -1,5 +1,33 @@
 [
  {
+  "id": "nin-pokopia-versao-3-0-0-disponivel-notas-completas",
+  "platform": "nin",
+  "category": "Notícias",
+  "gen": "switch2",
+  "title": "Pokémon Pokopia: versão 3.0.0 já está disponível e traz opções gráficas, três Cloud Islands e 14 novos emotes",
+  "excerpt": "As notas completas da Nintendo revelam novidades além das já anunciadas, como ajustes de qualidade gráfica e molduras de Terastallization e Mega Evolution.",
+  "body": "<p>A <strong>versão 3.0.0</strong> de <strong>Pokémon Pokopia</strong> já está disponível no <strong>Switch 2</strong>. A página de suporte da Nintendo lista o lançamento em <strong>8 de dezembro</strong> e traz as notas completas, com novidades que não tinham sido anunciadas antes, como <strong>opções gráficas</strong> e <strong>14 novos emotes</strong>.</p>\n<h3>Novidades confirmadas nas notas</h3>\n<ul><li>Opções de <strong>qualidade gráfica</strong> e de <strong>alcance da iluminação</strong> no menu de configurações.</li><li>O limite de <strong>Cloud Islands</strong> por usuário sobe para <strong>três</strong>, com novas opções de tamanho e de escuridão para áreas subterrâneas e de mar profundo.</li><li><strong>14 novos emotes</strong> ligados a golpes de Pokémon.</li><li>Novas molduras de foto de <strong>Terastallization</strong> e <strong>Mega Evolution</strong>, liberadas para quem tem dados salvos de Pokémon Scarlet ou Violet e de Pokémon Legends: Z-A.</li></ul>\n<h3>Recursos já anunciados</h3>\n<ul><li>Decoração de fotos e limite do álbum ampliado de <strong>80 para 200</strong>.</li><li><strong>Câmera drone</strong>, que precisa ser comprada na loja do jogo.</li><li>Busca de itens pelo menu de coleção da Pokédex, também liberada por uma melhoria comprada na loja.</li></ul>\n<h3>Correções</h3>\n<ul><li>A lista traz dezenas de correções, entre elas travamentos do jogo em certas condições, vibração do controle que não parava e controles que deixavam de responder.</li><li>A atualização é obrigatória para usar os recursos online, e todos os jogadores precisam estar na mesma versão para jogar juntos.</li></ul>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/nin-pokopia-versao-3-0-0-disponivel-notas-completas.jpg",
+  "read_time": "2 min",
+  "published_at": "2026-12-09T10:20:34.795194+00:00",
+  "featured": false,
+  "created_at": "2026-12-09T10:20:34.795194+00:00",
+  "title_en": "Pokémon Pokopia: version 3.0.0 is out now with graphics options, three Cloud Islands and 14 new emotes",
+  "excerpt_en": "Nintendo's full notes reveal additions beyond those already announced, such as graphics quality settings and Terastallization and Mega Evolution frames.",
+  "body_en": "<p><strong>Version 3.0.0</strong> of <strong>Pokémon Pokopia</strong> is now available on <strong>Switch 2</strong>. Nintendo's support page lists it as released on <strong>December 8</strong> and includes the full notes, with additions that had not been announced before, such as <strong>graphics options</strong> and <strong>14 new emotes</strong>.</p>\n<h3>New in the notes</h3>\n<ul><li><strong>Graphics quality</strong> and <strong>lighting range</strong> options in the Settings menu.</li><li>The maximum number of <strong>Cloud Islands</strong> per user rises to <strong>three</strong>, with new size presets and a darkness option for underground and deep-sea areas.</li><li><strong>14 new emotes</strong> related to Pokémon moves.</li><li>New <strong>Terastallization</strong> and <strong>Mega Evolution</strong> photo frames, unlocked with save data from Pokémon Scarlet or Violet and Pokémon Legends: Z-A.</li></ul>\n<h3>Previously announced features</h3>\n<ul><li>Photo decoration and an album limit raised from <strong>80 to 200</strong>.</li><li>A <strong>drone camera</strong>, which must be bought from the in-game shop.</li><li>Item search from the Pokédex Collection menu, also unlocked by an upgrade bought from the shop.</li></ul>\n<h3>Fixes</h3>\n<ul><li>The list includes dozens of fixes, among them game freezes under certain conditions, controller vibration that would not stop and controls becoming unresponsive.</li><li>The update is required to use online features, and all players must be on the same version to play together.</li></ul>",
+  "fontes": [
+   {
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71348/~/how-to-update-pok%C3%A9mon-pokopia",
+    "nome": "Nintendo Support"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-0-here-are-the-full-patch-notes",
+    "nome": "Nintendo Life"
+   }
+  ]
+ },
+ {
   "id": "xbox-gta6-xbox-cloud-gaming-smart-tvs-samsung",
   "platform": "xbox",
   "category": "Notícias",
@@ -820,34 +848,6 @@
   ]
  },
  {
-  "id": "ps-gta6-atualizacao-obrigatoria-ps5",
-  "platform": "ps",
-  "category": "Notícias",
-  "gen": "ps5",
-  "title": "GTA VI exige nova atualização do sistema do PS5; baixe antes do lançamento",
-  "excerpt": "A Sony avisou que a atualização é obrigatória para jogar GTA VI e recomendou baixá-la antes da meia-noite de 19 de novembro.",
-  "body": "<p>Quem vai jogar <strong>GTA VI</strong> no PS5 precisa atualizar o console antes. A Sony lançou uma nova atualização do sistema do PS5 e avisou, pela conta oficial PlayStation Support, que ela é <strong>obrigatória para jogar GTA VI</strong>.</p>\n<h3>O que fazer</h3>\n<ul>\n<li>Baixe a atualização do sistema do PS5 antes da meia-noite de <strong>19 de novembro</strong>, dia do lançamento do jogo.</li>\n<li>Sem ela, não dá para começar a jogar GTA VI no console.</li>\n</ul>",
-  "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/ps-gta6-atualizacao-obrigatoria-ps5.jpg",
-  "read_time": "1 min",
-  "published_at": "2026-11-18T10:20:11.434146+00:00",
-  "featured": false,
-  "created_at": "2026-11-18T10:20:11.434146+00:00",
-  "title_en": "GTA VI requires a new PS5 system update; download it before launch",
-  "excerpt_en": "Sony said the update is required to play GTA VI and recommended downloading it before midnight on November 19.",
-  "body_en": "<p>Anyone planning to play <strong>GTA VI</strong> on PS5 needs to update their console first. Sony has released a new PS5 system software update and said, through its official PlayStation Support account, that it is <strong>required to play GTA VI</strong>.</p>\n<h3>What to do</h3>\n<ul>\n<li>Download the PS5 system update before midnight on <strong>November 19</strong>, the game's launch day.</li>\n<li>Without it, you cannot start playing GTA VI on the console.</li>\n</ul>",
-  "fontes": [
-   {
-    "url": "https://x.com/PS_Support_US/status/2122863683881619685",
-    "nome": "PlayStation Support (X)"
-   },
-   {
-    "url": "https://www.pushsquare.com/news/2026/11/gta-6-requires-new-ps5-firmware-update-to-play",
-    "nome": "Push Square"
-   }
-  ]
- },
- {
   "id": "nin-splatoon-3-versao-12-0-0-patch",
   "platform": "nin",
   "category": "Notícias",
@@ -876,6 +876,34 @@
    {
     "url": "https://www.gematsu.com/2026/11/splatoon-3-version-12-0-0-update-launches-november-17",
     "nome": "Gematsu"
+   }
+  ]
+ },
+ {
+  "id": "ps-gta6-atualizacao-obrigatoria-ps5",
+  "platform": "ps",
+  "category": "Notícias",
+  "gen": "ps5",
+  "title": "GTA VI exige nova atualização do sistema do PS5; baixe antes do lançamento",
+  "excerpt": "A Sony avisou que a atualização é obrigatória para jogar GTA VI e recomendou baixá-la antes da meia-noite de 19 de novembro.",
+  "body": "<p>Quem vai jogar <strong>GTA VI</strong> no PS5 precisa atualizar o console antes. A Sony lançou uma nova atualização do sistema do PS5 e avisou, pela conta oficial PlayStation Support, que ela é <strong>obrigatória para jogar GTA VI</strong>.</p>\n<h3>O que fazer</h3>\n<ul>\n<li>Baixe a atualização do sistema do PS5 antes da meia-noite de <strong>19 de novembro</strong>, dia do lançamento do jogo.</li>\n<li>Sem ela, não dá para começar a jogar GTA VI no console.</li>\n</ul>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/ps-gta6-atualizacao-obrigatoria-ps5.jpg",
+  "read_time": "1 min",
+  "published_at": "2026-11-18T10:20:11.434146+00:00",
+  "featured": false,
+  "created_at": "2026-11-18T10:20:11.434146+00:00",
+  "title_en": "GTA VI requires a new PS5 system update; download it before launch",
+  "excerpt_en": "Sony said the update is required to play GTA VI and recommended downloading it before midnight on November 19.",
+  "body_en": "<p>Anyone planning to play <strong>GTA VI</strong> on PS5 needs to update their console first. Sony has released a new PS5 system software update and said, through its official PlayStation Support account, that it is <strong>required to play GTA VI</strong>.</p>\n<h3>What to do</h3>\n<ul>\n<li>Download the PS5 system update before midnight on <strong>November 19</strong>, the game's launch day.</li>\n<li>Without it, you cannot start playing GTA VI on the console.</li>\n</ul>",
+  "fontes": [
+   {
+    "url": "https://x.com/PS_Support_US/status/2122863683881619685",
+    "nome": "PlayStation Support (X)"
+   },
+   {
+    "url": "https://www.pushsquare.com/news/2026/11/gta-6-requires-new-ps5-firmware-update-to-play",
+    "nome": "Push Square"
    }
   ]
  },

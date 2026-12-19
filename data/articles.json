@@ -1,5 +1,33 @@
 [
  {
+  "id": "xbox-halo-filme-skydance-warcraft-serie",
+  "platform": "xbox",
+  "category": "Notícias",
+  "gen": "series-x",
+  "title": "Halo vai ganhar seu primeiro filme em parceria do Xbox com a Skydance",
+  "excerpt": "O Xbox ampliou a parceria com a Skydance para desenvolver um longa de Halo e uma série de TV de Warcraft. Ainda não há diretor nem data.",
+  "body": "<p>O Xbox anunciou que ampliou a parceria com a <strong>Skydance</strong> para levar duas das suas maiores franquias para as telas: <strong>Halo</strong> vai virar o <strong>primeiro filme da série</strong>, e <strong>Warcraft</strong> vai ganhar uma <strong>série de TV</strong>. O anúncio saiu no Xbox Wire em 18 de dezembro, assinado por Kayleen Walters, presidente do Xbox XP, a divisão que leva as marcas da empresa para cinema, TV e outros produtos.</p><h3>O que foi confirmado</h3><ul><li><strong>Halo:</strong> será desenvolvido como o primeiro longa-metragem da franquia, que completa 25 anos.</li><li><strong>Warcraft:</strong> a série terá produção executiva de <strong>Jonathan Nolan, Lisa Joy e Athena Wickham</strong>, da Kilter Films.</li><li>Segundo o Xbox, \"Halo e Warcraft estão entre as franquias mais amadas dos videogames\".</li></ul><h3>O que ainda falta saber</h3><ul><li>Não foram divulgados diretor, roteiristas, elenco, data de estreia nem onde o filme e a série serão exibidos.</li></ul>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/xbox-halo-filme-skydance-warcraft-serie.jpg",
+  "read_time": "2 min",
+  "published_at": "2026-12-19T23:22:19.0093+00:00",
+  "featured": false,
+  "created_at": "2026-12-19T23:22:19.0093+00:00",
+  "title_en": "Halo is getting its first movie as Xbox expands its Skydance partnership",
+  "excerpt_en": "Xbox has expanded its partnership with Skydance to develop a Halo feature film and a Warcraft TV series. No director or date yet.",
+  "body_en": "<p>Xbox announced it has expanded its partnership with <strong>Skydance</strong> to bring two of its biggest franchises to the screen: <strong>Halo</strong> will become the <strong>series' first feature film</strong>, and <strong>Warcraft</strong> will get a <strong>TV series</strong>. The announcement went up on Xbox Wire on December 18, signed by Kayleen Walters, president of Xbox XP, the division that takes the company's brands to film, TV and other products.</p><h3>What was confirmed</h3><ul><li><strong>Halo:</strong> it will be developed into the franchise's first feature film, as the series turns 25.</li><li><strong>Warcraft:</strong> the series will be executive produced by <strong>Jonathan Nolan, Lisa Joy and Athena Wickham</strong> of Kilter Films.</li><li>In Xbox's words, \"Halo and Warcraft are two of the most beloved franchises in video gaming.\"</li></ul><h3>Still unknown</h3><ul><li>No director, writers, cast, release date or distributor has been announced for either project.</li></ul>",
+  "fontes": [
+   {
+    "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+    "nome": "Xbox Wire"
+   },
+   {
+    "url": "https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series",
+    "nome": "Gematsu"
+   }
+  ]
+ },
+ {
   "id": "nin-zelda-filme-nintendo-direct-22-dezembro",
   "platform": "nin",
   "category": "Notícias",

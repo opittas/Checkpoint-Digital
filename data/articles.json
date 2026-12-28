@@ -1,29 +1,29 @@
 [
  {
-  "id": "nin-nintendo-pux-subsidiaria-desenvolvimento",
-  "platform": "nin",
+  "id": "ps-politica-privacidade-playstation-dados-treino-ia",
+  "platform": "ps",
   "category": "Notícias",
-  "gen": "switch2",
-  "title": "Nintendo vai transformar a PUX em subsidiária para reforçar o desenvolvimento de jogos",
-  "excerpt": "A Nintendo vai subir sua fatia na empresa de tecnologia de 49,22% para 70%. A compra deve ser concluída em 1º de abril de 2027.",
-  "body": "<p>A <strong>Nintendo</strong> anunciou que vai comprar mais ações da <strong>PUX Corporation</strong> e transformá-la oficialmente em uma <strong>subsidiária</strong>. Segundo a empresa, o objetivo é criar uma base sólida para o desenvolvimento de software.</p><h3>Os termos do negócio</h3><ul><li>A participação da Nintendo sobe de <strong>49,22% para 70%</strong>.</li><li>As ações serão compradas da <strong>Morpho Inc.</strong> por <strong>210 milhões de ienes</strong>.</li><li>A <strong>Panasonic Holdings</strong> continua com os outros 30%.</li><li>A conclusão está prevista para <strong>1º de abril de 2027</strong>.</li></ul><h3>Impacto</h3><ul><li>A Nintendo diz que o efeito nos seus resultados será pequeno.</li></ul>",
+  "gen": "ps5",
+  "title": "Política de privacidade da PlayStation prevê uso de dados pessoais para treinar IA",
+  "excerpt": "A versão atual da política diz que a Sony pode usar dados para desenvolver e treinar modelos de IA. Não há uma opção específica para recusar esse uso.",
+  "body": "<p>Jogadores de PS5 repercutiram um trecho da <strong>política de privacidade global da PlayStation</strong>. Ele diz que a Sony pode usar informações pessoais para desenvolver novas tecnologias, <strong>\"including developing and training artificial intelligence and machine learning models\"</strong> (incluindo o desenvolvimento e o treino de modelos de inteligência artificial e aprendizado de máquina).</p><h3>O que diz a política</h3><ul><li>O trecho está na seção sobre <strong>como a Sony usa as informações pessoais</strong> coletadas nos seus serviços.</li><li>A política não detalha <strong>quais dados</strong> seriam usados nem <strong>quais tecnologias</strong> estão sendo desenvolvidas.</li><li>O trecho já aparece na <strong>versão 10 (2026.08)</strong> da política.</li><li>O documento afirma que a Sony <strong>não aceita dinheiro em troca de compartilhar</strong> informações pessoais.</li></ul><h3>Dá para recusar?</h3><ul><li>Entre as escolhas de privacidade oferecidas ao usuário, <strong>não há uma opção específica</strong> para recusar o uso dos dados em treino de IA.</li><li>Para usuários do <strong>Espaço Econômico Europeu, do Reino Unido e da Suíça</strong>, a política lista o direito geral de se opor ao tratamento de dados \"em algumas circunstâncias\", como prevê a lei local.</li></ul><p>A Push Square lembra que a política de privacidade da <strong>Microsoft</strong> tem uma cláusula parecida.</p>",
   "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/nin-nintendo-pux-subsidiaria-desenvolvimento.jpg",
-  "read_time": "1 min",
-  "published_at": "2026-12-25T10:24:56.041567+00:00",
+  "image_url": "imagens/capas/ps-politica-privacidade-playstation-dados-treino-ia.jpg",
+  "read_time": "2 min",
+  "published_at": "2026-12-28T17:23:00.438439+00:00",
   "featured": false,
-  "created_at": "2026-12-25T10:24:56.041567+00:00",
-  "title_en": "Nintendo will make PUX a subsidiary to strengthen its game development",
-  "excerpt_en": "Nintendo will raise its stake in the tech company from 49.22% to 70%. The deal is due to close on April 1, 2027.",
-  "body_en": "<p><strong>Nintendo</strong> has announced it will buy more shares of <strong>PUX Corporation</strong> and officially make it a <strong>subsidiary</strong>. According to the company, the goal is to build a solid foundation for software development.</p><h3>Deal terms</h3><ul><li>Nintendo's stake rises from <strong>49.22% to 70%</strong>.</li><li>The shares are being bought from <strong>Morpho Inc.</strong> for <strong>210 million yen</strong>.</li><li><strong>Panasonic Holdings</strong> keeps the remaining 30%.</li><li>Completion is expected on <strong>April 1, 2027</strong>.</li></ul><h3>Impact</h3><ul><li>Nintendo says the effect on its results will be minor.</li></ul>",
+  "created_at": "2026-12-28T17:23:00.438439+00:00",
+  "title_en": "PlayStation privacy policy allows personal data to be used to train AI",
+  "excerpt_en": "The current policy says Sony may use data to develop and train AI models. There is no specific option to refuse that use.",
+  "body_en": "<p>PS5 players have been reacting to a passage in the <strong>global PlayStation privacy policy</strong>. It says Sony may use personal information to develop new technologies, <strong>\"including developing and training artificial intelligence and machine learning models\"</strong>.</p><h3>What the policy says</h3><ul><li>The passage sits in the section on <strong>how Sony uses the personal information</strong> it collects through its services.</li><li>The policy does not detail <strong>which data</strong> would be used or <strong>which technologies</strong> are being developed.</li><li>The passage already appears in <strong>Version 10 (2026.08)</strong> of the policy.</li><li>The document states that Sony <strong>does not accept money in exchange for sharing</strong> personal information.</li></ul><h3>Can you refuse?</h3><ul><li>Among the privacy choices offered to users, there is <strong>no specific option</strong> to refuse the use of data for AI training.</li><li>For users in the <strong>European Economic Area, the UK and Switzerland</strong>, the policy lists a general right to object to processing \"in some circumstances\", as local law provides.</li></ul><p>Push Square notes that <strong>Microsoft</strong>'s privacy policy has a similar clause.</p>",
   "fontes": [
    {
-    "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
-    "nome": "Nintendo (comunicado)"
+    "url": "https://www.playstation.com/en-gb/legal/privacy-policy/",
+    "nome": "PlayStation (Política de Privacidade)"
    },
    {
-    "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-    "nome": "Nintendo Life"
+    "url": "https://www.pushsquare.com/news/2026/12/updated-ps5-privacy-policy-allows-your-personal-data-to-be-used-for-ai-training",
+    "nome": "Push Square"
    }
   ]
  },
@@ -59,6 +59,34 @@
    },
    {
     "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+    "nome": "Nintendo Life"
+   }
+  ]
+ },
+ {
+  "id": "nin-nintendo-pux-subsidiaria-desenvolvimento",
+  "platform": "nin",
+  "category": "Notícias",
+  "gen": "switch2",
+  "title": "Nintendo vai transformar a PUX em subsidiária para reforçar o desenvolvimento de jogos",
+  "excerpt": "A Nintendo vai subir sua fatia na empresa de tecnologia de 49,22% para 70%. A compra deve ser concluída em 1º de abril de 2027.",
+  "body": "<p>A <strong>Nintendo</strong> anunciou que vai comprar mais ações da <strong>PUX Corporation</strong> e transformá-la oficialmente em uma <strong>subsidiária</strong>. Segundo a empresa, o objetivo é criar uma base sólida para o desenvolvimento de software.</p><h3>Os termos do negócio</h3><ul><li>A participação da Nintendo sobe de <strong>49,22% para 70%</strong>.</li><li>As ações serão compradas da <strong>Morpho Inc.</strong> por <strong>210 milhões de ienes</strong>.</li><li>A <strong>Panasonic Holdings</strong> continua com os outros 30%.</li><li>A conclusão está prevista para <strong>1º de abril de 2027</strong>.</li></ul><h3>Impacto</h3><ul><li>A Nintendo diz que o efeito nos seus resultados será pequeno.</li></ul>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/nin-nintendo-pux-subsidiaria-desenvolvimento.jpg",
+  "read_time": "1 min",
+  "published_at": "2026-12-25T10:24:56.041567+00:00",
+  "featured": false,
+  "created_at": "2026-12-25T10:24:56.041567+00:00",
+  "title_en": "Nintendo will make PUX a subsidiary to strengthen its game development",
+  "excerpt_en": "Nintendo will raise its stake in the tech company from 49.22% to 70%. The deal is due to close on April 1, 2027.",
+  "body_en": "<p><strong>Nintendo</strong> has announced it will buy more shares of <strong>PUX Corporation</strong> and officially make it a <strong>subsidiary</strong>. According to the company, the goal is to build a solid foundation for software development.</p><h3>Deal terms</h3><ul><li>Nintendo's stake rises from <strong>49.22% to 70%</strong>.</li><li>The shares are being bought from <strong>Morpho Inc.</strong> for <strong>210 million yen</strong>.</li><li><strong>Panasonic Holdings</strong> keeps the remaining 30%.</li><li>Completion is expected on <strong>April 1, 2027</strong>.</li></ul><h3>Impact</h3><ul><li>Nintendo says the effect on its results will be minor.</li></ul>",
+  "fontes": [
+   {
+    "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html",
+    "nome": "Nintendo (comunicado)"
+   },
+   {
+    "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
     "nome": "Nintendo Life"
    }
   ]
@@ -164,29 +192,29 @@
   ]
  },
  {
-  "id": "nin-pokopia-versao-3-0-1-notas-de-atualizacao",
+  "id": "nin-switch-sports-resort-versao-1-1-1-correcoes",
   "platform": "nin",
   "category": "Notícias",
   "gen": "switch2",
-  "title": "Pokémon Pokopia recebe versão 3.0.1 com três correções",
-  "excerpt": "A atualização, datada de 22 de dezembro, corrige problemas em um pedido de Rocky Ridges, no Professor Tangrowth e em um desafio de fotos.",
-  "body": "<p><strong>Pokémon Pokopia</strong> recebeu a <strong>versão 3.0.1</strong>, com data de 22 de dezembro. É uma atualização pequena, só com correções, que chega depois da grande versão 3.0.0.</p><h3>O que foi corrigido</h3><ul><li>Um problema com a <strong>panela da festa dos flocos de neve</strong>, ligado a um pedido em <strong>Rocky Ridges</strong>.</li><li>Um problema ao tirar o <strong>chapéu de professor</strong> do <strong>Professor Tangrowth</strong>.</li><li>A pontuação errada exigida no desafio <strong>\"Take a 100,000-point pic!\"</strong>.</li></ul><h3>Como atualizar</h3><ul><li>Basta abrir o jogo com o console conectado à internet. As notas oficiais estão na página de suporte da Nintendo.</li></ul>",
+  "title": "Nintendo Switch Sports Resort recebe versão 1.1.1 no Switch 2",
+  "excerpt": "A atualização corrige a leitura do movimento dos Joy-Con no tênis, problemas nas partidas online e no medidor de ranking.",
+  "body": "<p><strong>Nintendo Switch Sports Resort</strong> recebeu a <strong>versão 1.1.1</strong> no Switch 2, com data de 22 de dezembro. A atualização substitui a versão 1.1.0 e traz apenas correções.</p><h3>O que foi corrigido</h3><ul><li>A leitura do <strong>movimento dos Joy-Con</strong> nas raquetadas do <strong>tênis</strong>.</li><li>Problemas nas <strong>partidas online</strong>.</li><li>Um problema no <strong>medidor de ranking</strong>.</li><li>Várias outras correções menores de jogabilidade.</li></ul>",
   "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/nin-pokopia-versao-3-0-1-notas-de-atualizacao.jpg",
+  "image_url": "imagens/capas/nin-switch-sports-resort-versao-1-1-1-correcoes.jpg",
   "read_time": "1 min",
   "published_at": "2026-12-23T10:24:18.489651+00:00",
   "featured": false,
   "created_at": "2026-12-23T10:24:18.489651+00:00",
-  "title_en": "Pokémon Pokopia gets version 3.0.1 with three fixes",
-  "excerpt_en": "The update, dated December 22, fixes issues with a Rocky Ridges request, Professor Tangrowth and a photo challenge.",
-  "body_en": "<p><strong>Pokémon Pokopia</strong> has received <strong>version 3.0.1</strong>, dated December 22. It is a small, fixes-only update that follows the big version 3.0.0.</p><h3>What was fixed</h3><ul><li>An issue with the <strong>snowflake party cooking pot</strong>, tied to a request in <strong>Rocky Ridges</strong>.</li><li>An issue when removing the <strong>Professor's Headpiece</strong> from <strong>Professor Tangrowth</strong>.</li><li>The wrong score threshold in the <strong>\"Take a 100,000-point pic!\"</strong> challenge.</li></ul><h3>How to update</h3><ul><li>Just launch the game while the console is online. The official notes are on Nintendo's support page.</li></ul>",
+  "title_en": "Nintendo Switch Sports Resort gets version 1.1.1 on Switch 2",
+  "excerpt_en": "The update fixes Joy-Con swing detection in tennis, online match issues and the rank gauge.",
+  "body_en": "<p><strong>Nintendo Switch Sports Resort</strong> has received <strong>version 1.1.1</strong> on Switch 2, dated December 22. The update replaces version 1.1.0 and only brings fixes.</p><h3>What was fixed</h3><ul><li><strong>Joy-Con swing</strong> detection in <strong>tennis</strong>.</li><li>Issues in <strong>online matches</strong>.</li><li>An issue with the <strong>rank gauge</strong>.</li><li>Several other minor gameplay fixes.</li></ul>",
   "fontes": [
    {
-    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71348",
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71855",
     "nome": "Nintendo Support"
    },
    {
-    "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
+    "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
     "nome": "Nintendo Life"
    }
   ]
@@ -224,29 +252,29 @@
   ]
  },
  {
-  "id": "nin-switch-sports-resort-versao-1-1-1-correcoes",
+  "id": "nin-pokopia-versao-3-0-1-notas-de-atualizacao",
   "platform": "nin",
   "category": "Notícias",
   "gen": "switch2",
-  "title": "Nintendo Switch Sports Resort recebe versão 1.1.1 no Switch 2",
-  "excerpt": "A atualização corrige a leitura do movimento dos Joy-Con no tênis, problemas nas partidas online e no medidor de ranking.",
-  "body": "<p><strong>Nintendo Switch Sports Resort</strong> recebeu a <strong>versão 1.1.1</strong> no Switch 2, com data de 22 de dezembro. A atualização substitui a versão 1.1.0 e traz apenas correções.</p><h3>O que foi corrigido</h3><ul><li>A leitura do <strong>movimento dos Joy-Con</strong> nas raquetadas do <strong>tênis</strong>.</li><li>Problemas nas <strong>partidas online</strong>.</li><li>Um problema no <strong>medidor de ranking</strong>.</li><li>Várias outras correções menores de jogabilidade.</li></ul>",
+  "title": "Pokémon Pokopia recebe versão 3.0.1 com três correções",
+  "excerpt": "A atualização, datada de 22 de dezembro, corrige problemas em um pedido de Rocky Ridges, no Professor Tangrowth e em um desafio de fotos.",
+  "body": "<p><strong>Pokémon Pokopia</strong> recebeu a <strong>versão 3.0.1</strong>, com data de 22 de dezembro. É uma atualização pequena, só com correções, que chega depois da grande versão 3.0.0.</p><h3>O que foi corrigido</h3><ul><li>Um problema com a <strong>panela da festa dos flocos de neve</strong>, ligado a um pedido em <strong>Rocky Ridges</strong>.</li><li>Um problema ao tirar o <strong>chapéu de professor</strong> do <strong>Professor Tangrowth</strong>.</li><li>A pontuação errada exigida no desafio <strong>\"Take a 100,000-point pic!\"</strong>.</li></ul><h3>Como atualizar</h3><ul><li>Basta abrir o jogo com o console conectado à internet. As notas oficiais estão na página de suporte da Nintendo.</li></ul>",
   "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/nin-switch-sports-resort-versao-1-1-1-correcoes.jpg",
+  "image_url": "imagens/capas/nin-pokopia-versao-3-0-1-notas-de-atualizacao.jpg",
   "read_time": "1 min",
   "published_at": "2026-12-23T10:24:18.489651+00:00",
   "featured": false,
   "created_at": "2026-12-23T10:24:18.489651+00:00",
-  "title_en": "Nintendo Switch Sports Resort gets version 1.1.1 on Switch 2",
-  "excerpt_en": "The update fixes Joy-Con swing detection in tennis, online match issues and the rank gauge.",
-  "body_en": "<p><strong>Nintendo Switch Sports Resort</strong> has received <strong>version 1.1.1</strong> on Switch 2, dated December 22. The update replaces version 1.1.0 and only brings fixes.</p><h3>What was fixed</h3><ul><li><strong>Joy-Con swing</strong> detection in <strong>tennis</strong>.</li><li>Issues in <strong>online matches</strong>.</li><li>An issue with the <strong>rank gauge</strong>.</li><li>Several other minor gameplay fixes.</li></ul>",
+  "title_en": "Pokémon Pokopia gets version 3.0.1 with three fixes",
+  "excerpt_en": "The update, dated December 22, fixes issues with a Rocky Ridges request, Professor Tangrowth and a photo challenge.",
+  "body_en": "<p><strong>Pokémon Pokopia</strong> has received <strong>version 3.0.1</strong>, dated December 22. It is a small, fixes-only update that follows the big version 3.0.0.</p><h3>What was fixed</h3><ul><li>An issue with the <strong>snowflake party cooking pot</strong>, tied to a request in <strong>Rocky Ridges</strong>.</li><li>An issue when removing the <strong>Professor's Headpiece</strong> from <strong>Professor Tangrowth</strong>.</li><li>The wrong score threshold in the <strong>\"Take a 100,000-point pic!\"</strong> challenge.</li></ul><h3>How to update</h3><ul><li>Just launch the game while the console is online. The official notes are on Nintendo's support page.</li></ul>",
   "fontes": [
    {
-    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71855",
+    "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71348",
     "nome": "Nintendo Support"
    },
    {
-    "url": "https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1",
+    "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-updated-to-version-3-0-1-here-are-the-full-patch-notes",
     "nome": "Nintendo Life"
    }
   ]
@@ -464,29 +492,29 @@
   ]
  },
  {
-  "id": "ps-phantom-blade-zero-teste-3-horas-ps-plus-premium",
+  "id": "ps-pragmata-passa-3-milhoes-de-copias-vendidas",
   "platform": "ps",
   "category": "Notícias",
   "gen": "ps5",
-  "title": "Phantom Blade Zero ganha teste gratuito de 3 horas no PS Plus Premium",
-  "excerpt": "Assinantes do PS Plus Premium já podem jogar as primeiras três horas, e o progresso e os troféus passam para a versão completa.",
-  "body": "<p>A PlayStation liberou um <strong>teste de 3 horas</strong> de <strong>Phantom Blade Zero</strong> para assinantes do <strong>PS Plus Premium</strong>. O teste já está disponível no PS5.</p><h3>Como funciona</h3><ul><li>Exclusivo do nível <strong>Premium</strong> do PS Plus.</li><li>O tempo dá para passar pelo prólogo e ainda explorar a primeira região do jogo.</li><li>Quem comprar o jogo depois mantém o <strong>progresso e os troféus</strong> conquistados no teste.</li><li>Não foi informada uma data de encerramento do teste.</li></ul>",
+  "title": "PRAGMATA passa de 3 milhões de cópias vendidas",
+  "excerpt": "A Capcom anunciou um novo marco de vendas para a aventura de ficção científica, lançada em abril para PS5, Xbox Series, Switch 2 e PC.",
+  "body": "<p>A Capcom anunciou que <strong>PRAGMATA</strong> já vendeu mais de <strong>3 milhões de cópias</strong> no mundo todo. A aventura de ação de ficção científica com mecânicas de hacking chegou às lojas em abril de 2026, e a empresa afirma que as vendas \"continuam mostrando crescimento sólido\".</p><h3>Os marcos de vendas</h3><ul><li><strong>1 milhão</strong> nos dois primeiros dias após o lançamento.</li><li><strong>2 milhões</strong> em 16 dias.</li><li><strong>3 milhões</strong>, anunciado agora pela Capcom.</li></ul><h3>Onde jogar</h3><ul><li>PRAGMATA saiu em 17 de abril para <strong>PS5, Xbox Series X|S e PC</strong> (Steam).</li><li>A versão de <strong>Switch 2</strong> também saiu em abril; no Japão, ela chegou em 24 de abril.</li></ul>",
   "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/ps-phantom-blade-zero-teste-3-horas-ps-plus-premium.jpg",
+  "image_url": "imagens/capas/ps-pragmata-passa-3-milhoes-de-copias-vendidas.jpg",
   "read_time": "2 min",
   "published_at": "2026-12-17T10:24:26.056431+00:00",
   "featured": false,
   "created_at": "2026-12-17T10:24:26.056431+00:00",
-  "title_en": "Phantom Blade Zero gets a free 3-hour trial on PS Plus Premium",
-  "excerpt_en": "PS Plus Premium members can now play the first three hours, with progress and trophies carrying over to the full game.",
-  "body_en": "<p>PlayStation has released a <strong>3-hour trial</strong> of <strong>Phantom Blade Zero</strong> for <strong>PS Plus Premium</strong> members. The trial is available now on PS5.</p><h3>How it works</h3><ul><li>Exclusive to the PS Plus <strong>Premium</strong> tier.</li><li>That is enough time to finish the prologue and explore the game's opening region.</li><li>If you buy the game afterwards, your <strong>progress and trophies</strong> from the trial carry over.</li><li>No end date has been given for the trial.</li></ul>",
+  "title_en": "PRAGMATA tops 3 million copies sold",
+  "excerpt_en": "Capcom has announced a new sales milestone for its sci-fi adventure, released in April on PS5, Xbox Series, Switch 2 and PC.",
+  "body_en": "<p>Capcom has announced that <strong>PRAGMATA</strong> has sold more than <strong>3 million copies</strong> worldwide. The sci-fi hacking action adventure launched in April 2026, and the company says sales \"have continued to show solid growth\".</p><h3>Sales milestones</h3><ul><li><strong>1 million</strong> in its first two days on sale.</li><li><strong>2 million</strong> in 16 days.</li><li><strong>3 million</strong>, now announced by Capcom.</li></ul><h3>Where to play</h3><ul><li>PRAGMATA launched on April 17 for <strong>PS5, Xbox Series X|S and PC</strong> (Steam).</li><li>The <strong>Switch 2</strong> version also launched in April, arriving in Japan on April 24.</li></ul>",
   "fontes": [
    {
-    "url": "https://x.com/PlayStation/status/2133013616156627209",
-    "nome": "PlayStation (X)"
+    "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
+    "nome": "Gematsu"
    },
    {
-    "url": "https://www.pushsquare.com/news/2026/12/try-this-years-best-ps5-action-game-on-ps-plus-premium",
+    "url": "https://www.pushsquare.com/news/2026/12/ps5-fan-favourite-pragmata-reaches-another-sales-milestone",
     "nome": "Push Square"
    }
   ]
@@ -520,29 +548,29 @@
   ]
  },
  {
-  "id": "ps-pragmata-passa-3-milhoes-de-copias-vendidas",
+  "id": "ps-phantom-blade-zero-teste-3-horas-ps-plus-premium",
   "platform": "ps",
   "category": "Notícias",
   "gen": "ps5",
-  "title": "PRAGMATA passa de 3 milhões de cópias vendidas",
-  "excerpt": "A Capcom anunciou um novo marco de vendas para a aventura de ficção científica, lançada em abril para PS5, Xbox Series, Switch 2 e PC.",
-  "body": "<p>A Capcom anunciou que <strong>PRAGMATA</strong> já vendeu mais de <strong>3 milhões de cópias</strong> no mundo todo. A aventura de ação de ficção científica com mecânicas de hacking chegou às lojas em abril de 2026, e a empresa afirma que as vendas \"continuam mostrando crescimento sólido\".</p><h3>Os marcos de vendas</h3><ul><li><strong>1 milhão</strong> nos dois primeiros dias após o lançamento.</li><li><strong>2 milhões</strong> em 16 dias.</li><li><strong>3 milhões</strong>, anunciado agora pela Capcom.</li></ul><h3>Onde jogar</h3><ul><li>PRAGMATA saiu em 17 de abril para <strong>PS5, Xbox Series X|S e PC</strong> (Steam).</li><li>A versão de <strong>Switch 2</strong> também saiu em abril; no Japão, ela chegou em 24 de abril.</li></ul>",
+  "title": "Phantom Blade Zero ganha teste gratuito de 3 horas no PS Plus Premium",
+  "excerpt": "Assinantes do PS Plus Premium já podem jogar as primeiras três horas, e o progresso e os troféus passam para a versão completa.",
+  "body": "<p>A PlayStation liberou um <strong>teste de 3 horas</strong> de <strong>Phantom Blade Zero</strong> para assinantes do <strong>PS Plus Premium</strong>. O teste já está disponível no PS5.</p><h3>Como funciona</h3><ul><li>Exclusivo do nível <strong>Premium</strong> do PS Plus.</li><li>O tempo dá para passar pelo prólogo e ainda explorar a primeira região do jogo.</li><li>Quem comprar o jogo depois mantém o <strong>progresso e os troféus</strong> conquistados no teste.</li><li>Não foi informada uma data de encerramento do teste.</li></ul>",
   "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/ps-pragmata-passa-3-milhoes-de-copias-vendidas.jpg",
+  "image_url": "imagens/capas/ps-phantom-blade-zero-teste-3-horas-ps-plus-premium.jpg",
   "read_time": "2 min",
   "published_at": "2026-12-17T10:24:26.056431+00:00",
   "featured": false,
   "created_at": "2026-12-17T10:24:26.056431+00:00",
-  "title_en": "PRAGMATA tops 3 million copies sold",
-  "excerpt_en": "Capcom has announced a new sales milestone for its sci-fi adventure, released in April on PS5, Xbox Series, Switch 2 and PC.",
-  "body_en": "<p>Capcom has announced that <strong>PRAGMATA</strong> has sold more than <strong>3 million copies</strong> worldwide. The sci-fi hacking action adventure launched in April 2026, and the company says sales \"have continued to show solid growth\".</p><h3>Sales milestones</h3><ul><li><strong>1 million</strong> in its first two days on sale.</li><li><strong>2 million</strong> in 16 days.</li><li><strong>3 million</strong>, now announced by Capcom.</li></ul><h3>Where to play</h3><ul><li>PRAGMATA launched on April 17 for <strong>PS5, Xbox Series X|S and PC</strong> (Steam).</li><li>The <strong>Switch 2</strong> version also launched in April, arriving in Japan on April 24.</li></ul>",
+  "title_en": "Phantom Blade Zero gets a free 3-hour trial on PS Plus Premium",
+  "excerpt_en": "PS Plus Premium members can now play the first three hours, with progress and trophies carrying over to the full game.",
+  "body_en": "<p>PlayStation has released a <strong>3-hour trial</strong> of <strong>Phantom Blade Zero</strong> for <strong>PS Plus Premium</strong> members. The trial is available now on PS5.</p><h3>How it works</h3><ul><li>Exclusive to the PS Plus <strong>Premium</strong> tier.</li><li>That is enough time to finish the prologue and explore the game's opening region.</li><li>If you buy the game afterwards, your <strong>progress and trophies</strong> from the trial carry over.</li><li>No end date has been given for the trial.</li></ul>",
   "fontes": [
    {
-    "url": "https://www.gematsu.com/2026/12/pragmata-sales-top-three-million",
-    "nome": "Gematsu"
+    "url": "https://x.com/PlayStation/status/2133013616156627209",
+    "nome": "PlayStation (X)"
    },
    {
-    "url": "https://www.pushsquare.com/news/2026/12/ps5-fan-favourite-pragmata-reaches-another-sales-milestone",
+    "url": "https://www.pushsquare.com/news/2026/12/try-this-years-best-ps5-action-game-on-ps-plus-premium",
     "nome": "Push Square"
    }
   ]
@@ -580,34 +608,6 @@
   ]
  },
  {
-  "id": "nin-famitsu-30-novembro-6-dezembro-dragon-quest-monsters-zelda-oot-710-mil",
-  "platform": "nin",
-  "category": "Notícias",
-  "gen": "switch2",
-  "title": "Famitsu: Dragon Quest Monsters estreia com 290 mil no Japão; Zelda: Ocarina of Time passa de 710 mil",
-  "excerpt": "Na semana de 30 de novembro a 6 de dezembro, GTA VI caiu para 8º, e o Switch 2 vendeu 68 mil unidades contra 23 mil da família PS5.",
-  "body": "<p><strong>Dragon Quest Monsters: The Withered World</strong> estreou no topo das vendas físicas no Japão, com <strong>290.188 cópias</strong> somando Switch 2, Switch e PS5 na semana de <strong>30 de novembro a 6 de dezembro</strong>, segundo a <strong>Famitsu</strong>. <strong>Zelda: Ocarina of Time</strong> ficou em 5º e passou de <strong>710 mil</strong>, e <strong>GTA VI</strong> caiu para 8º.</p>\n<h3>Top 10 de software</h3>\n<ul><li><strong>1º Dragon Quest Monsters: The Withered World</strong> (Switch 2): 156.932.</li><li><strong>2º Dragon Quest Monsters: The Withered World</strong> (Switch): 92.907.</li><li><strong>3º Monster Hunter Wilds</strong> (Switch 2): 78.997.</li><li><strong>4º Dragon Quest Monsters: The Withered World</strong> (PS5): 40.349.</li><li><strong>5º The Legend of Zelda: Ocarina of Time</strong> (Switch 2): 22.807, com 710.887 no total.</li><li><strong>6º Nintendo Switch Sports Resort</strong> (Switch 2): 16.385, com 155.440 no total.</li><li><strong>7º Rhythm Heaven Groove</strong> (Switch): 15.204, com 1.161.858 no total.</li><li><strong>8º Grand Theft Auto VI</strong> (PS5): 12.084, com 260.967 no total.</li><li><strong>9º Tomodachi Life: Living the Dream</strong> (Switch): 10.370, com 1.670.707 no total.</li><li><strong>10º Splatoon Raiders</strong> (Switch 2): 6.864, com 711.305 no total.</li></ul>\n<h3>Hardware na semana</h3>\n<ul><li><strong>Switch 2:</strong> 68.218 unidades.</li><li><strong>Família PS5:</strong> 23.341.</li><li><strong>Família Switch:</strong> 21.625.</li><li><strong>Família Xbox Series:</strong> 580.</li></ul>\n<p>Os números são estimativas da Famitsu e contam apenas vendas físicas.</p>",
-  "author": "Checkpoint Digital",
-  "image_url": "imagens/capas/nin-famitsu-30-novembro-6-dezembro-dragon-quest-monsters-zelda-oot-710-mil.jpg",
-  "read_time": "2 min",
-  "published_at": "2026-12-11T10:21:12.227033+00:00",
-  "featured": false,
-  "created_at": "2026-12-11T10:21:12.227033+00:00",
-  "title_en": "Famitsu: Dragon Quest Monsters debuts with 290,000 in Japan; Zelda: Ocarina of Time passes 710,000",
-  "excerpt_en": "In the week of November 30 to December 6, GTA VI dropped to 8th, and Switch 2 sold 68,000 units against 23,000 for the PS5 family.",
-  "body_en": "<p><strong>Dragon Quest Monsters: The Withered World</strong> debuted at the top of Japan's physical sales chart with <strong>290,188 copies</strong> across Switch 2, Switch and PS5 in the week of <strong>November 30 to December 6</strong>, according to <strong>Famitsu</strong>. <strong>Zelda: Ocarina of Time</strong> placed 5th and passed <strong>710,000</strong>, while <strong>GTA VI</strong> dropped to 8th.</p>\n<h3>Top 10 software</h3>\n<ul><li><strong>1. Dragon Quest Monsters: The Withered World</strong> (Switch 2): 156,932.</li><li><strong>2. Dragon Quest Monsters: The Withered World</strong> (Switch): 92,907.</li><li><strong>3. Monster Hunter Wilds</strong> (Switch 2): 78,997.</li><li><strong>4. Dragon Quest Monsters: The Withered World</strong> (PS5): 40,349.</li><li><strong>5. The Legend of Zelda: Ocarina of Time</strong> (Switch 2): 22,807, with 710,887 in total.</li><li><strong>6. Nintendo Switch Sports Resort</strong> (Switch 2): 16,385, with 155,440 in total.</li><li><strong>7. Rhythm Heaven Groove</strong> (Switch): 15,204, with 1,161,858 in total.</li><li><strong>8. Grand Theft Auto VI</strong> (PS5): 12,084, with 260,967 in total.</li><li><strong>9. Tomodachi Life: Living the Dream</strong> (Switch): 10,370, with 1,670,707 in total.</li><li><strong>10. Splatoon Raiders</strong> (Switch 2): 6,864, with 711,305 in total.</li></ul>\n<h3>Hardware for the week</h3>\n<ul><li><strong>Switch 2:</strong> 68,218 units.</li><li><strong>PS5 family:</strong> 23,341.</li><li><strong>Switch family:</strong> 21,625.</li><li><strong>Xbox Series family:</strong> 580.</li></ul>\n<p>The figures are Famitsu estimates and cover physical sales only.</p>",
-  "fontes": [
-   {
-    "url": "https://www.famitsu.com/article/202612/96837",
-    "nome": "Famitsu"
-   },
-   {
-    "url": "https://www.gematsu.com/2026/12/famitsu-sales-11-30-26-12-6-26",
-    "nome": "Gematsu"
-   }
-  ]
- },
- {
   "id": "ps-the-game-awards-2026-vencedores-gta6-jogo-do-ano",
   "platform": "ps",
   "category": "Notícias",
@@ -632,6 +632,34 @@
    {
     "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
     "nome": "Nintendo Life"
+   }
+  ]
+ },
+ {
+  "id": "nin-famitsu-30-novembro-6-dezembro-dragon-quest-monsters-zelda-oot-710-mil",
+  "platform": "nin",
+  "category": "Notícias",
+  "gen": "switch2",
+  "title": "Famitsu: Dragon Quest Monsters estreia com 290 mil no Japão; Zelda: Ocarina of Time passa de 710 mil",
+  "excerpt": "Na semana de 30 de novembro a 6 de dezembro, GTA VI caiu para 8º, e o Switch 2 vendeu 68 mil unidades contra 23 mil da família PS5.",
+  "body": "<p><strong>Dragon Quest Monsters: The Withered World</strong> estreou no topo das vendas físicas no Japão, com <strong>290.188 cópias</strong> somando Switch 2, Switch e PS5 na semana de <strong>30 de novembro a 6 de dezembro</strong>, segundo a <strong>Famitsu</strong>. <strong>Zelda: Ocarina of Time</strong> ficou em 5º e passou de <strong>710 mil</strong>, e <strong>GTA VI</strong> caiu para 8º.</p>\n<h3>Top 10 de software</h3>\n<ul><li><strong>1º Dragon Quest Monsters: The Withered World</strong> (Switch 2): 156.932.</li><li><strong>2º Dragon Quest Monsters: The Withered World</strong> (Switch): 92.907.</li><li><strong>3º Monster Hunter Wilds</strong> (Switch 2): 78.997.</li><li><strong>4º Dragon Quest Monsters: The Withered World</strong> (PS5): 40.349.</li><li><strong>5º The Legend of Zelda: Ocarina of Time</strong> (Switch 2): 22.807, com 710.887 no total.</li><li><strong>6º Nintendo Switch Sports Resort</strong> (Switch 2): 16.385, com 155.440 no total.</li><li><strong>7º Rhythm Heaven Groove</strong> (Switch): 15.204, com 1.161.858 no total.</li><li><strong>8º Grand Theft Auto VI</strong> (PS5): 12.084, com 260.967 no total.</li><li><strong>9º Tomodachi Life: Living the Dream</strong> (Switch): 10.370, com 1.670.707 no total.</li><li><strong>10º Splatoon Raiders</strong> (Switch 2): 6.864, com 711.305 no total.</li></ul>\n<h3>Hardware na semana</h3>\n<ul><li><strong>Switch 2:</strong> 68.218 unidades.</li><li><strong>Família PS5:</strong> 23.341.</li><li><strong>Família Switch:</strong> 21.625.</li><li><strong>Família Xbox Series:</strong> 580.</li></ul>\n<p>Os números são estimativas da Famitsu e contam apenas vendas físicas.</p>",
+  "author": "Checkpoint Digital",
+  "image_url": "imagens/capas/nin-famitsu-30-novembro-6-dezembro-dragon-quest-monsters-zelda-oot-710-mil.jpg",
+  "read_time": "2 min",
+  "published_at": "2026-12-11T10:21:12.227033+00:00",
+  "featured": false,
+  "created_at": "2026-12-11T10:21:12.227033+00:00",
+  "title_en": "Famitsu: Dragon Quest Monsters debuts with 290,000 in Japan; Zelda: Ocarina of Time passes 710,000",
+  "excerpt_en": "In the week of November 30 to December 6, GTA VI dropped to 8th, and Switch 2 sold 68,000 units against 23,000 for the PS5 family.",
+  "body_en": "<p><strong>Dragon Quest Monsters: The Withered World</strong> debuted at the top of Japan's physical sales chart with <strong>290,188 copies</strong> across Switch 2, Switch and PS5 in the week of <strong>November 30 to December 6</strong>, according to <strong>Famitsu</strong>. <strong>Zelda: Ocarina of Time</strong> placed 5th and passed <strong>710,000</strong>, while <strong>GTA VI</strong> dropped to 8th.</p>\n<h3>Top 10 software</h3>\n<ul><li><strong>1. Dragon Quest Monsters: The Withered World</strong> (Switch 2): 156,932.</li><li><strong>2. Dragon Quest Monsters: The Withered World</strong> (Switch): 92,907.</li><li><strong>3. Monster Hunter Wilds</strong> (Switch 2): 78,997.</li><li><strong>4. Dragon Quest Monsters: The Withered World</strong> (PS5): 40,349.</li><li><strong>5. The Legend of Zelda: Ocarina of Time</strong> (Switch 2): 22,807, with 710,887 in total.</li><li><strong>6. Nintendo Switch Sports Resort</strong> (Switch 2): 16,385, with 155,440 in total.</li><li><strong>7. Rhythm Heaven Groove</strong> (Switch): 15,204, with 1,161,858 in total.</li><li><strong>8. Grand Theft Auto VI</strong> (PS5): 12,084, with 260,967 in total.</li><li><strong>9. Tomodachi Life: Living the Dream</strong> (Switch): 10,370, with 1,670,707 in total.</li><li><strong>10. Splatoon Raiders</strong> (Switch 2): 6,864, with 711,305 in total.</li></ul>\n<h3>Hardware for the week</h3>\n<ul><li><strong>Switch 2:</strong> 68,218 units.</li><li><strong>PS5 family:</strong> 23,341.</li><li><strong>Switch family:</strong> 21,625.</li><li><strong>Xbox Series family:</strong> 580.</li></ul>\n<p>The figures are Famitsu estimates and cover physical sales only.</p>",
+  "fontes": [
+   {
+    "url": "https://www.famitsu.com/article/202612/96837",
+    "nome": "Famitsu"
+   },
+   {
+    "url": "https://www.gematsu.com/2026/12/famitsu-sales-11-30-26-12-6-26",
+    "nome": "Gematsu"
    }
   ]
  },
